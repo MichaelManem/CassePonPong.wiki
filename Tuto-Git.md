@@ -1,3 +1,20 @@
+# Gitignore
+
+
+Non, il n'est pas recommandé de pousser le dossier `node_modules` sur GitHub. Ce dossier contient toutes les dépendances de votre projet, qui peuvent être facilement installées à l'aide de la commande `npm install`. Étant donné que le dossier `node_modules` peut être volumineux et que les dépendances peuvent être installées à partir du fichier `package.json`, il est inutile d'inclure ce dossier dans votre dépôt.
+
+Pour éviter d'inclure le dossier `node_modules` dans votre dépôt, créez un fichier `.gitignore` à la racine de votre projet, s'il n'existe pas déjà. Dans ce fichier, ajoutez la ligne suivante :
+
+```
+node_modules/
+```
+
+Cela indiquera à Git d'ignorer le dossier `node_modules` lors de l'ajout et de la validation des fichiers. Une fois que vous avez ajouté cette ligne, le dossier `node_modules` ne sera plus poussé sur GitHub.
+
+N'oubliez pas de valider et pousser le fichier `.gitignore` lui-même pour que cette configuration soit prise en compte par Git.
+
+# How to push
+
 Pour pousser votre code sur GitHub, vous devez suivre les étapes suivantes en utilisant les commandes Git. Je vais vous guider à travers chaque étape avec une explication simple de chaque commande.
 
 1. **Vérifiez l'état de votre dépôt local**
@@ -43,15 +60,3 @@ Pour pousser votre code sur GitHub, vous devez suivre les étapes suivantes en u
    ```
 
 En suivant ces étapes, vos modifications seront poussées sur GitHub. Si vous rencontrez des problèmes lors de l'exécution de ces commandes, vérifiez que vous êtes connecté à GitHub avec vos identifiants et que vous avez les autorisations nécessaires pour pousser les modifications vers le dépôt concerné.
-
-Non, il n'est pas recommandé de pousser le dossier `node_modules` sur GitHub. Ce dossier contient toutes les dépendances de votre projet, qui peuvent être facilement installées à l'aide de la commande `npm install`. Étant donné que le dossier `node_modules` peut être volumineux et que les dépendances peuvent être installées à partir du fichier `package.json`, il est inutile d'inclure ce dossier dans votre dépôt.
-
-Pour éviter d'inclure le dossier `node_modules` dans votre dépôt, créez un fichier `.gitignore` à la racine de votre projet, s'il n'existe pas déjà. Dans ce fichier, ajoutez la ligne suivante :
-
-```
-node_modules/
-```
-
-Cela indiquera à Git d'ignorer le dossier `node_modules` lors de l'ajout et de la validation des fichiers. Une fois que vous avez ajouté cette ligne, le dossier `node_modules` ne sera plus poussé sur GitHub.
-
-N'oubliez pas de valider et pousser le fichier `.gitignore` lui-même pour que cette configuration soit prise en compte par Git.
