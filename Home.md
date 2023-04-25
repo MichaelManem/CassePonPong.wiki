@@ -18,7 +18,7 @@ CassePonPong est un jeu vidéo qui combine les éléments des jeux de casse-briq
 
 ## Configuration de l'environnement de développement
 
-Avant de commencer à travailler sur le projet, il est nécessaire de configurer votre environnement de développement. Suivez les étapes décrites dans la section [Configuration de l'environnement de développement](Configuration-de-lenvironnement-de-développement.md) pour installer les outils requis, cloner le dépôt et configurer le projet.
+Avant de commencer à travailler sur le projet, il est nécessaire de configurer votre environnement de développement. Suivez les étapes décrites dans la section [Configuration de l'environnement de développement](https://github.com/MichaelManem/CassePonPong/wiki/GPT_Configuration-de-l'environnement-de-d%C3%A9veloppement) pour installer les outils requis, cloner le dépôt et configurer le projet.
 
 ## Architecture du projet et organisation du code
 
