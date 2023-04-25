@@ -112,6 +112,11 @@ Voici quelques bonnes pratiques à adopter sur GitHub :
 
 En suivant ces conseils et en adoptant ces bonnes pratiques, vous serez en mesure de gérer et d'utiliser efficacement un projet sur GitHub.
 
+
+## Questions / Réponses
+
+### Je veux sécuriser ma branche pour que seule les pull request impact, comment faire ?
+
 Pour empêcher les push directs sur une branche spécifique telle que `develop` tout en autorisant les pull requests, vous devez mettre en place des règles de protection des branches dans votre dépôt GitHub. Voici comment procéder :
 
 1. Connectez-vous à votre compte GitHub et accédez au dépôt concerné.
