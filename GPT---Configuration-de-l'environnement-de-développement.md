@@ -72,4 +72,26 @@ Pour lancer le projet en mode développement, exécutez la commande suivante dan
 npm run dev
 ```
 
-Cela lancera un serveur de développement local et ouvrira votre navigateur par défaut à l'adresse `http://localhost:8080/`. Vous dev
+Cela lancera un serveur de développement local et ouvrira votre navigateur par défaut à l'adresse `http://localhost:8080/`. Vous devriez maintenant voir le jeu en action. Le serveur de développement détecte automatiquement les modifications apportées aux fichiers du projet et recompile et recharge la page automatiquement.
+
+## 8. Créer une nouvelle branche pour votre travail
+
+Avant de commencer à travailler sur une nouvelle fonctionnalité ou une correction de bug, il est recommandé de créer une nouvelle branche Git pour isoler vos modifications. Pour créer une nouvelle branche et basculer dessus, exécutez la commande suivante en remplaçant `<nom_de_branche>` par un nom de branche descriptif :
+
+```
+git checkout -b <nom_de_branche>
+```
+
+Cela vous permettra de travailler sur votre fonctionnalité ou correction sans affecter les autres branches et facilitera la soumission d'une pull request ultérieurement.
+
+## 9. Compiler le projet pour la production
+
+Une fois que vous avez terminé de travailler sur une fonctionnalité ou une correction et que vous êtes prêt à préparer votre travail pour la production, exécutez la commande suivante pour compiler le projet en mode production :
+
+```
+npm run build
+```
+
+Cela générera une version optimisée du jeu dans le dossier `dist` que vous pourrez déployer sur un serveur de production.
+
+En suivant ces étapes, vous aurez configuré votre environnement de développement et serez prêt à contribuer au projet CassePonPong. N'oubliez pas de consulter les autres sections du wiki pour plus d'informations sur l'architecture du projet, les bonnes pratiques et comment contribuer.
