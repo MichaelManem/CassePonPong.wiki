@@ -109,3 +109,150 @@ Pour pousser votre code sur GitHub, vous devez suivre les étapes suivantes en u
    ```
 
 En suivant ces étapes, vos modifications seront poussées sur GitHub. Si vous rencontrez des problèmes lors de l'exécution de ces commandes, vérifiez que vous êtes connecté à GitHub avec vos identifiants et que vous avez les autorisations nécessaires pour pousser les modifications vers le dépôt concerné.
+
+Voici une version réécrite et étape par étape du guide sur l'utilisation de Git à partir du lien que vous avez fourni :
+
+# Guide d'utilisation de Git
+
+Ce guide vous expliquera comment utiliser Git pour gérer vos projets et collaborer avec d'autres développeurs.
+
+## Étape 1 : Installer Git
+
+Avant de commencer, assurez-vous d'avoir installé Git sur votre ordinateur. Vous pouvez le télécharger et l'installer à partir du site Web officiel : [https://git-scm.com/downloads](https://git-scm.com/downloads)
+
+## Étape 2 : Configurer Git
+
+Après avoir installé Git, configurez votre nom d'utilisateur et votre adresse e-mail en utilisant les commandes suivantes :
+
+```
+git config --global user.name "Votre nom"
+git config --global user.email "votre.email@example.com"
+```
+
+## Étape 3 : Cloner un dépôt existant
+
+Pour cloner un dépôt existant sur GitHub ou tout autre hébergeur de dépôt Git, utilisez la commande `git clone` suivie de l'URL du dépôt :
+
+```
+git clone https://github.com/user/repo.git
+```
+
+Cela créera une copie locale du dépôt sur votre ordinateur.
+
+## Étape 4 : Créer un nouveau dépôt
+
+Pour créer un nouveau dépôt, commencez par créer un nouveau dossier pour votre projet et naviguez vers ce dossier dans le terminal. Ensuite, utilisez la commande `git init` pour initialiser un nouveau dépôt Git :
+
+```
+mkdir mon_projet
+cd mon_projet
+git init
+```
+
+## Étape 5 : Ajouter et valider des fichiers
+
+Pour ajouter des fichiers à votre dépôt, utilisez la commande `git add` :
+
+```
+git add fichier1.txt fichier2.txt
+```
+
+Vous pouvez également utiliser `git add .` pour ajouter tous les fichiers du répertoire courant.
+
+Après avoir ajouté les fichiers, créez un commit avec la commande `git commit` :
+
+```
+git commit -m "Message de commit"
+```
+
+## Étape 6 : Pousser les modifications sur un dépôt distant
+
+Avant de pouvoir pousser vos modifications sur un dépôt distant, vous devez ajouter l'URL du dépôt distant à votre configuration Git. Utilisez la commande `git remote add` :
+
+```
+git remote add origin https://github.com/user/repo.git
+```
+
+Une fois que le dépôt distant est configuré, utilisez la commande `git push` pour pousser vos modifications :
+
+```
+git push -u origin main
+```
+
+## Étape 7 : Tirer les modifications depuis un dépôt distant
+
+Pour mettre à jour votre dépôt local avec les modifications du dépôt distant, utilisez la commande `git pull` :
+
+```
+git pull origin main
+```
+
+## Étape 8 : Créer et changer de branche
+
+Pour créer une nouvelle branche et basculer sur cette branche, utilisez les commandes `git branch` et `git checkout` :
+
+```
+git branch ma_nouvelle_branche
+git checkout ma_nouvelle_branche
+```
+
+Vous pouvez également utiliser la commande `git checkout` avec l'option `-b` pour créer et basculer sur une nouvelle branche en une seule étape :
+
+```
+git checkout -b ma_nouvelle_branche
+```
+
+## Étape 9 : Fusionner les branches
+
+Pour fusionner une branche dans une autre, basculez d'abord sur la branche dans laquelle vous souhaitez fusionner les modifications. Par exemple, si vous voulez fusionner la branche `ma_nouvelle_branche` dans la branche `main`, commencez par basculer sur la branche `main` :
+
+```
+git checkout main
+```
+
+Ensuite, utilisez la commande `git merge` pour fusionner la branche :
+
+```
+git merge ma_nouvelle_branche
+```
+
+Si des conflits surviennent lors de la fusion, vous devrez les résoudre manuellement en éditant les fichiers concernés, puis en ajoutant et en validant à nouveau les fichiers résolus.
+
+## Étape 10 : Supprimer une branche
+
+Pour supprimer une branche locale, utilisez la commande `git branch` avec l'option `-d` :
+
+```
+git branch -d ma_nouvelle_branche
+```
+
+Pour supprimer une branche distante, utilisez la commande `git push` avec l'option `--delete` :
+
+```
+git push origin --delete ma_nouvelle_branche
+```
+
+## Étape 11 : Gérer les conflits
+
+Lorsque vous travaillez avec d'autres personnes sur un projet, il peut arriver que des conflits se produisent lors de la fusion des modifications. Lorsqu'un conflit se produit, Git marque les fichiers concernés avec des marqueurs de conflit, indiquant les sections en conflit.
+
+Pour résoudre un conflit, ouvrez les fichiers concernés dans un éditeur de texte et recherchez les marqueurs de conflit, qui ressemblent à ceci :
+
+```
+<<<<<<< HEAD
+Code dans la branche actuelle
+=======
+Code dans la branche en conflit
+>>>>>>> ma_nouvelle_branche
+```
+
+Éditez le fichier pour résoudre le conflit, en supprimant les marqueurs de conflit et en conservant le code que vous souhaitez garder. Ensuite, ajoutez et validez les fichiers résolus :
+
+```
+git add fichier_resolu.txt
+git commit -m "Conflit résolu"
+```
+
+Cela mettra à jour le commit de fusion en cours avec les modifications résolues.
+
+Voilà, vous avez maintenant un guide étape par étape pour utiliser Git. N'hésitez pas à vous référer à ce guide lorsque vous travaillez sur vos projets.
