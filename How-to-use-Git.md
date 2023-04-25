@@ -255,4 +255,67 @@ git commit -m "Conflit résolu"
 
 Cela mettra à jour le commit de fusion en cours avec les modifications résolues.
 
-Voilà, vous avez maintenant un guide étape par étape pour utiliser Git. N'hésitez pas à vous référer à ce guide lorsque vous travaillez sur vos projets.
+## Étape 12 : Utiliser un fichier `.gitignore`
+
+Le fichier `.gitignore` est un fichier texte utilisé pour indiquer à Git les fichiers ou dossiers qui ne doivent pas être suivis et inclus dans votre dépôt. Il est particulièrement utile pour exclure les fichiers temporaires, les fichiers de configuration spécifiques à l'environnement de développement, les fichiers de build ou les fichiers contenant des informations sensibles.
+
+Voici comment créer et utiliser un fichier `.gitignore` :
+
+1. Créez un fichier nommé `.gitignore` à la racine de votre dépôt (si ce n'est pas déjà fait).
+
+2. Ouvrez le fichier `.gitignore` dans un éditeur de texte.
+
+3. Ajoutez des règles pour les fichiers ou dossiers que vous souhaitez ignorer, en plaçant chaque règle sur une nouvelle ligne.
+
+Voici quelques exemples de règles courantes à ajouter à un fichier `.gitignore` :
+
+- **Fichiers temporaires et de sauvegarde**
+
+  ```
+  *~
+  .*.swp
+  .DS_Store
+  ```
+
+- **Fichiers de configuration de l'éditeur de texte ou de l'IDE**
+
+  ```
+  .vscode/
+  .idea/
+  *.suo
+  *.user
+  *.userprefs
+  ```
+
+- **Dossiers de dépendances et de build**
+
+  ```
+  node_modules/
+  dist/
+  build/
+  ```
+
+- **Fichiers de journalisation**
+
+  ```
+  *.log
+  logs/
+  ```
+
+- **Fichiers de configuration secrets**
+
+  ```
+  .env
+  secrets.json
+  ```
+
+Assurez-vous de personnaliser les règles en fonction des besoins spécifiques de votre projet et de votre environnement de développement.
+
+Une fois que vous avez créé et configuré votre fichier `.gitignore`, ajoutez-le et validez-le dans votre dépôt :
+
+```
+git add .gitignore
+git commit -m "Ajout du fichier .gitignore"
+```
+
+Cela permettra à Git d'ignorer les fichiers et dossiers spécifiés lors de l'ajout et de la validation des fichiers, les gardant ainsi hors de votre dépôt.
