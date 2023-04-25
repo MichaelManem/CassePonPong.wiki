@@ -206,11 +206,11 @@ git commit -m "Ajout du fichier .gitignore"
 
 Cela permettra à Git d'ignorer les fichiers et dossiers spécifiés lors de l'ajout et de la validation des fichiers, les gardant ainsi hors de votre dépôt.
 
-## Questions / Réponse
+## Questions / Réponses
 
 ### Pourquoi on utilise des branches nommées main et develop ?
 
-Sur GitHub, l'utilisation des branches `main` et `develop` est une convention courante basée sur le modèle de branching appelé "Git Flow". Ce modèle a été développé pour faciliter la gestion des projets avec plusieurs développeurs et pour gérer efficacement les versions et les déploiements du code.
+Sur GitHub, l'utilisation des branches `main` (des fois appelée `master`) et `develop` est une convention courante basée sur le modèle de branching appelé "Git Flow". Ce modèle a été développé pour faciliter la gestion des projets avec plusieurs développeurs et pour gérer efficacement les versions et les déploiements du code.
 
 Voici quelques raisons pour lesquelles les gens utilisent ces deux branches :
 
