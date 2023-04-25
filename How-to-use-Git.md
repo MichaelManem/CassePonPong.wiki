@@ -205,3 +205,21 @@ git commit -m "Ajout du fichier .gitignore"
 ```
 
 Cela permettra à Git d'ignorer les fichiers et dossiers spécifiés lors de l'ajout et de la validation des fichiers, les gardant ainsi hors de votre dépôt.
+
+# 13. Why main and develop branches exist ?
+
+Sur GitHub, l'utilisation des branches `main` et `develop` est une convention courante basée sur le modèle de branching appelé "Git Flow". Ce modèle a été développé pour faciliter la gestion des projets avec plusieurs développeurs et pour gérer efficacement les versions et les déploiements du code.
+
+Voici quelques raisons pour lesquelles les gens utilisent ces deux branches :
+
+1. **Séparation des environnements de développement et de production :** La branche `main` représente généralement l'état actuel de la production, c'est-à-dire le code qui est déployé et utilisé par les utilisateurs finaux. La branche `develop` sert de branche de développement intégrée, où les fonctionnalités et les correctifs sont développés, testés et intégrés avant d'être fusionnés dans la branche `main`.
+
+2. **Organisation et clarté :** L'utilisation de deux branches distinctes aide à garder le code propre et organisé. Les développeurs savent que la branche `main` contient le code de production stable et que la branche `develop` est destinée au développement de nouvelles fonctionnalités et à la résolution de bugs.
+
+3. **Simplification du processus de version :** Dans le cadre du Git Flow, lorsqu'une version doit être créée, une branche de version est créée à partir de la branche `develop`. Cette branche de version permet de préparer la prochaine version en mettant à jour les numéros de version, en corrigeant les derniers bugs et en effectuant d'autres tâches liées à la préparation de la version. Une fois la version prête, elle est fusionnée dans la branche `main` et une étiquette de version est créée.
+
+4. **Réduction des conflits :** L'utilisation de différentes branches pour différentes parties du processus de développement permet de réduire les conflits et de faciliter la résolution des problèmes lorsque plusieurs développeurs travaillent sur le même projet.
+
+5. **Facilitation des revues de code et des tests :** Les nouvelles fonctionnalités et les correctifs sont généralement développés dans des branches séparées basées sur la branche `develop`. Une fois qu'ils sont prêts, ils sont fusionnés dans la branche `develop` via des pull requests. Cela permet de réaliser des revues de code approfondies et des tests d'intégration avant que le code ne soit fusionné dans la branche `main`.
+
+En résumé, l'utilisation des branches `main` et `develop` est une pratique courante car elle offre une structure claire et organisée pour la gestion des projets, en séparant les différents environnements et en facilitant la collaboration entre les développeurs.
