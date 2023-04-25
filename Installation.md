@@ -116,10 +116,56 @@ window.addEventListener('load', () => {
 });
 ```
 
-## 7. Compilation et exécution du jeu
+### Étape 7 : Compilation et exécution du jeu
 
-- Exécutez `npx tsc` pour compiler vos fichiers TypeScript en JavaScript.
-- Utilisez un serveur local (par exemple, `http-server` ou `live-server`) pour afficher votre jeu dans un navigateur.
+1. **Compiler les fichiers TypeScript en JavaScript**
+
+   Dans cette étape, vous allez convertir votre code TypeScript en JavaScript pour pouvoir l'exécuter dans un navigateur. Pour ce faire, ouvrez un terminal à la racine de votre projet et exécutez la commande suivante :
+
+   ```
+   npx tsc
+   ```
+
+   Cette commande compilera tous vos fichiers TypeScript en JavaScript en utilisant la configuration définie dans votre fichier `tsconfig.json`. Les fichiers JavaScript compilés seront placés dans le dossier `dist` (ou le dossier que vous avez spécifié dans la configuration).
+
+2. **Exécuter le jeu dans un navigateur**
+
+   Pour exécuter votre jeu dans un navigateur, vous devez utiliser un serveur local. Il existe plusieurs outils pour cela, tels que `http-server` ou `live-server`. Vous pouvez les installer via `npm` en exécutant l'une des commandes suivantes :
+
+   ```
+   npm install -g http-server
+   ```
+
+   ou
+
+   ```
+   npm install -g live-server
+   ```
+
+   Une fois que vous avez installé l'un de ces serveurs, vous pouvez l'exécuter à la racine de votre projet en tapant la commande appropriée :
+
+   ```
+   http-server
+   ```
+
+   ou
+
+   ```
+   live-server
+   ```
+
+   Le serveur démarrera et ouvrira automatiquement votre jeu dans un navigateur par défaut. Vous devriez maintenant être en mesure de voir et d'interagir avec votre jeu.
+
+Si vous préférez, vous pouvez également configurer des scripts dans votre fichier `package.json` pour automatiser ces tâches. Par exemple, vous pouvez ajouter les lignes suivantes à la section "scripts" de votre `package.json` :
+
+```json
+"scripts": {
+  "build": "tsc",
+  "start": "live-server"
+}
+```
+
+Maintenant, vous pouvez simplement exécuter `npm run build` pour compiler votre code et `npm start` pour lancer le serveur local.
 
 ## 8. Débogage et optimisation
 
