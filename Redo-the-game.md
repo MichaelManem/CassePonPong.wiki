@@ -74,3 +74,35 @@ Le jeu consiste en un personnage (joueur) qui saute pour éviter les obstacles v
    ```
 
 En suivant ces étapes, vous devriez être en mesure de recréer le jeu décrit dans l'article en utilisant Phaser. Phaser simplifie certaines tâches, telles que la gestion des collisions et des entrées utilisateur, grâce à ses fonctionnalités intégrées.
+
+
+
+
+---
+
+ASSETS
+
+Here are some resources you could use for your TypeScript with Phaser game:
+
+Player Assets
+
+OpenGameArt.org - Platformer Assets: https://opengameart.org/content/platformer-art-deluxe
+Kenney Assets - Platformer Characters: https://kenney.nl/assets/platformer-characters-1
+itch.io - Game Assets: https://itch.io/game-assets/tag-2d
+Enemy Assets
+
+OpenGameArt.org - Enemy Assets: https://opengameart.org/content/enemy-collection-2d
+Kenney Assets - Platformer Enemies: https://kenney.nl/assets/platformer-enemies
+itch.io - Game Assets: https://itch.io/game-assets/tag-2d
+Background Assets
+
+OpenGameArt.org - 2D Game Backgrounds: https://opengameart.org/content/2d-game-backgrounds
+Kenney Assets - Platformer Backgrounds: https://kenney.nl/assets/platformer-pack-redux
+itch.io - Game Assets: https://itch.io/game-assets/tag-2d
+Music and Sound Effects
+
+Free Music Archive: https://freemusicarchive.org/
+FreeSound: https://freesound.org/
+Bensound: https://www.bensound.com/
+Zapsplat: https://www.zapsplat.com/
+Please note that while these resources offer free assets, make sure to check the licensing agreements for each resource to ensure that the assets can be used in your project without any legal issues.
