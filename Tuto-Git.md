@@ -1,0 +1,45 @@
+Pour pousser votre code sur GitHub, vous devez suivre les étapes suivantes en utilisant les commandes Git. Je vais vous guider à travers chaque étape avec une explication simple de chaque commande.
+
+1. **Vérifiez l'état de votre dépôt local**
+
+   Utilisez la commande `git status` pour voir les fichiers qui ont été modifiés, ajoutés ou supprimés. Cette commande vous donnera également des informations sur la branche sur laquelle vous travaillez.
+
+   ```
+   git status
+   ```
+
+2. **Ajoutez les fichiers modifiés, nouveaux et/ou supprimés à l'index**
+
+   Utilisez la commande `git add` pour ajouter les fichiers que vous souhaitez pousser sur GitHub. Pour ajouter tous les fichiers modifiés, nouveaux et supprimés, utilisez `git add .`. Le `.` signifie "tous les fichiers du répertoire courant et des sous-répertoires".
+
+   ```
+   git add .
+   ```
+
+3. **Validez les modifications**
+
+   Utilisez la commande `git commit` pour créer un nouveau commit avec les modifications que vous avez ajoutées à l'index. Cette commande doit être suivie d'une option `-m` et d'un message de commit entre guillemets. Le message de commit devrait décrire brièvement les modifications que vous avez apportées.
+
+   ```
+   git commit -m "Description des modifications apportées"
+   ```
+
+4. **Tirez les modifications du dépôt distant**
+
+   Avant de pousser vos modifications, il est recommandé de tirer les modifications éventuelles du dépôt distant pour éviter les conflits. Utilisez la commande `git pull` suivie du nom du dépôt distant (généralement `origin`) et du nom de la branche (généralement `main` ou `master`).
+
+   ```
+   git pull origin main
+   ```
+
+   *Si des conflits surviennent lors de cette étape, vous devrez les résoudre manuellement en éditant les fichiers concernés, puis en ajoutant et en validant à nouveau les fichiers résolus.*
+
+5. **Poussez les modifications vers le dépôt distant**
+
+   Utilisez la commande `git push` suivie du nom du dépôt distant (généralement `origin`) et du nom de la branche pour pousser vos modifications vers GitHub.
+
+   ```
+   git push origin main
+   ```
+
+En suivant ces étapes, vos modifications seront poussées sur GitHub. Si vous rencontrez des problèmes lors de l'exécution de ces commandes, vérifiez que vous êtes connecté à GitHub avec vos identifiants et que vous avez les autorisations nécessaires pour pousser les modifications vers le dépôt concerné.
