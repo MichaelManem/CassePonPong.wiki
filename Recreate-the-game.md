@@ -1,4 +1,4 @@
-Pour recréer le jeu décrit dans (l'article)[https://iamschulz.com/writing-a-game-in-typescript/] en utilisant Phaser, vous pouvez suivre les étapes ci-dessous. Nous nous concentrerons sur les parties spécifiques au jeu, en supposant que vous avez déjà configuré un projet TypeScript avec Phaser comme décrit précédemment.
+Pour recréer le jeu décrit dans [l'article](tps://iamschulz.com/writing-a-game-in-typescript/) en utilisant Phaser, vous pouvez suivre les étapes ci-dessous. Nous nous concentrerons sur les parties spécifiques au jeu, en supposant que vous avez déjà configuré un projet TypeScript avec Phaser comme décrit précédemment.
 
 Le jeu consiste en un personnage (joueur) qui saute pour éviter les obstacles venant de la droite de l'écran. Voici les étapes pour créer ce jeu avec Phaser :
 
