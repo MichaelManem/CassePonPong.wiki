@@ -116,7 +116,7 @@ window.addEventListener('load', () => {
 });
 ```
 
-### Étape 7 : Compilation et exécution du jeu
+## 7. Compilation et exécution du jeu
 
 1. **Compiler les fichiers TypeScript en JavaScript**
 
