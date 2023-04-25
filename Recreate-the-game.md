@@ -1,0 +1,76 @@
+Pour recréer le jeu décrit dans l'article en utilisant Phaser, vous pouvez suivre les étapes ci-dessous. Nous nous concentrerons sur les parties spécifiques au jeu, en supposant que vous avez déjà configuré un projet TypeScript avec Phaser comme décrit précédemment.
+
+Le jeu consiste en un personnage (joueur) qui saute pour éviter les obstacles venant de la droite de l'écran. Voici les étapes pour créer ce jeu avec Phaser :
+
+1. **Chargement des ressources**
+
+   Dans la méthode `preload` de la classe `MainScene`, chargez les images pour le personnage et l'obstacle :
+
+   ```typescript
+   preload() {
+     this.load.image('player', 'assets/player.png');
+     this.load.image('obstacle', 'assets/obstacle.png');
+   }
+   ```
+
+2. **Création des objets du jeu**
+
+   Dans la méthode `create` de la classe `MainScene`, créez le personnage (joueur) et les obstacles en utilisant les images chargées précédemment. Ajoutez également la physique et les contrôles pour le joueur :
+
+   ```typescript
+   private player: Phaser.Physics.Arcade.Sprite;
+   private obstacles: Phaser.Physics.Arcade.Group;
+
+   create() {
+     this.player = this.physics.add.sprite(100, 450, 'player');
+     this.player.setCollideWorldBounds(true);
+
+     this.obstacles = this.physics.add.group();
+
+     // Contrôles
+     this.input.keyboard.on('keydown-SPACE', () => {
+       if (this.player.body.touching.down) {
+         this.player.setVelocityY(-400);
+       }
+     });
+   }
+   ```
+
+3. **Gestion des obstacles**
+
+   Dans la méthode `update` de la classe `MainScene`, ajoutez la logique pour faire apparaître les obstacles de manière aléatoire et les déplacer vers la gauche. Supprimez les obstacles lorsqu'ils sont hors de l'écran :
+
+   ```typescript
+   private lastObstacleSpawnTime: number = 0;
+
+   update(time: number, delta: number) {
+     // Gérer les obstacles
+     if (time - this.lastObstacleSpawnTime > 1500) {
+       const obstacle = this.physics.add.sprite(800, 450, 'obstacle');
+       this.obstacles.add(obstacle);
+       obstacle.setVelocityX(-200);
+
+       this.lastObstacleSpawnTime = time;
+     }
+
+     this.obstacles.getChildren().forEach((obstacle) => {
+       if (obstacle.x < -obstacle.width) {
+         this.obstacles.remove(obstacle);
+         obstacle.destroy();
+       }
+     });
+   }
+   ```
+
+4. **Détection des collisions**
+
+   Pour détecter les collisions entre le joueur et les obstacles, ajoutez le code suivant à la fin de la méthode `create` :
+
+   ```typescript
+   this.physics.add.collider(this.player, this.obstacles, () => {
+     // Logique de fin de jeu (par exemple, redémarrer la scène)
+     this.scene.restart();
+   });
+   ```
+
+En suivant ces étapes, vous devriez être en mesure de recréer le jeu décrit dans l'article en utilisant Phaser. Phaser simplifie certaines tâches, telles que la gestion des collisions et des entrées utilisateur, grâce à ses fonctionnalités intégrées.
