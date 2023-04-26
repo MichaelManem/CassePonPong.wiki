@@ -80,7 +80,7 @@ En suivant ces étapes, vous devriez être en mesure de recréer le jeu décrit 
 
 ---
 
-ASSETS
+# **ASSETS**
 
 Here are some resources you could use for your TypeScript with Phaser game:
 
@@ -108,6 +108,7 @@ Zapsplat: https://www.zapsplat.com/
 Please note that while these resources offer free assets, make sure to check the licensing agreements for each resource to ensure that the assets can be used in your project without any legal issues.
 
 ---
+# **CREATE GAME MENU**
 
 To create a game menu in Phaser 3 using TypeScript, you can create a new scene that handles the menu UI and transitions to other game scenes.
 
