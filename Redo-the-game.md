@@ -167,3 +167,29 @@ let game = new Phaser.Game(config);
 In this code, we create a new game instance using the `Phaser.Game` class, and define a game configuration object that includes the `MenuScene`, `GameScene`, and other game scenes. We pass this configuration object to the game instance's constructor to start the game.
 
 Note that you will need to define and implement the `GameScene` and other game scenes separately, and transition to them from the menu scene as needed. Additionally, you can customize the menu UI and add other UI elements as desired.
+
+---
+
+# Whats best between launch or start Scene
+
+In terms of optimization, using the `launch` or `start` method in Phaser depends on your specific use case and requirements. Let's take a closer look at each method:
+
+1. `launch` method:
+   - The `launch` method is used to start a Scene that doesn't pause any other active Scenes.
+   - It allows you to add a new Scene to the Scene Manager and start it without interrupting or pausing any currently running Scenes.
+   - This method is useful when you want to add an additional Scene to the game without affecting the flow of existing Scenes.
+   - It can be beneficial for adding overlay menus, modal dialogs, or temporary Scenes that run concurrently with the main gameplay.
+   - The `launch` method is typically used for Scenes that don't require exclusive control over the game flow.
+
+2. `start` method:
+   - The `start` method is used to start a Scene and pause all other currently running Scenes.
+   - It allows you to start a Scene as the active and visible Scene while pausing all other running Scenes.
+   - This method is suitable for scenarios where you want to switch to a new Scene as the primary focus of the game, such as transitioning from a menu to the gameplay scene.
+   - When using the `start` method, the previously running Scene will be paused and won't update or render until it becomes active again.
+
+To determine which method is better for optimization in your specific case, consider the nature and purpose of the Scenes you're working with:
+
+- If you have a menu or overlay that should run concurrently with the main gameplay, using `launch` can be a more efficient approach as it allows multiple Scenes to be active simultaneously.
+- If you're transitioning between different primary Scenes (e.g., menu to gameplay), using `start` ensures that only one Scene is actively running at a time, potentially reducing unnecessary calculations and rendering for paused Scenes.
+
+In summary, choosing between `launch` and `start` depends on how you want your Scenes to interact and the specific needs of your game. Consider the flow and purpose of each Scene and choose the method that best suits your requirements for optimization and functionality.
